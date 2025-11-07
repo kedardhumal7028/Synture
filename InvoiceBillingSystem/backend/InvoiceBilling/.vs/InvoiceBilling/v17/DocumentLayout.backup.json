@@ -1,0 +1,474 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\entities\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\enums\\gsttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\enums\\gsttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\enums\\invoicestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\enums\\invoicestatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\mappings\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\mappings\\automapperprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\repositories\\invoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\repositories\\iinvoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\repositories\\iinvoicerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\repositories\\clientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\repositories\\iclientrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\repositories\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\repositories\\irepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1426FB02-2803-4E5B-8A17-03CC691E749B}|InvoiceBilling.Infrastructure\\InvoiceBilling.Infrastructure.csproj|solutionrelative:invoicebilling.infrastructure\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\validators\\invoicevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\validators\\invoicevalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\validators\\productvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\validators\\productvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\validators\\clientvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\validators\\clientvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\dtos\\reportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\dtos\\reportdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\dtos\\paymentdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\dtos\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\dtos\\invoicedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\dtos\\productdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\dtos\\clientdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\entities\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\entities\\reminder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\entities\\invoiceitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\entities\\invoice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|d:\\synture\\invoicebillingsystem\\backend\\invoicebilling\\invoicebilling.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DC7CB7E2-BE40-42C5-857A-DA0CE6ED86D0}|InvoiceBilling.Core\\InvoiceBilling.Core.csproj|solutionrelative:invoicebilling.core\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AutoMapperProfile.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Mappings\\AutoMapperProfile.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Mappings\\AutoMapperProfile.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Mappings\\AutoMapperProfile.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Mappings\\AutoMapperProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:01:31.662Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InvoiceRepository.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Repositories\\InvoiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:00:57.913Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IInvoiceRepository.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\IInvoiceRepository.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Repositories\\IInvoiceRepository.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\IInvoiceRepository.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Repositories\\IInvoiceRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:00:41.761Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InvoiceStatus.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Enums\\InvoiceStatus.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Enums\\InvoiceStatus.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Enums\\InvoiceStatus.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Enums\\InvoiceStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:54:36.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "GstType.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Enums\\GstType.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Enums\\GstType.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Enums\\GstType.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Enums\\GstType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:54:51.799Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Enums\\PaymentStatus.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:55:05.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Client.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Client.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Entities\\Client.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Client.cs*",
+              "RelativeToolTip": "InvoiceBilling.Core\\Entities\\Client.cs*",
+              "ViewState": "AgIAACcAAAAAAAAAAAAswDAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:25:47.833Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ClientRepository.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\ClientRepository.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Repositories\\ClientRepository.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\ClientRepository.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Repositories\\ClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:00:24.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IClientRepository.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\IClientRepository.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Repositories\\IClientRepository.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\IClientRepository.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Repositories\\IClientRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T14:00:09.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Repositories\\Repository.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\Repository.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Repositories\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:59:53.33Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IRepository.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\IRepository.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Repositories\\IRepository.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Repositories\\IRepository.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Repositories\\IRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:59:36.657Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Data\\DbInitializer.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:59:00.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "InvoiceBilling.Infrastructure\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:58:45.194Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InvoiceValidator.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Validators\\InvoiceValidator.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Validators\\InvoiceValidator.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Validators\\InvoiceValidator.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Validators\\InvoiceValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:58:03.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductValidator.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Validators\\ProductValidator.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Validators\\ProductValidator.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Validators\\ProductValidator.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Validators\\ProductValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:57:46.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ClientValidator.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Validators\\ClientValidator.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Validators\\ClientValidator.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Validators\\ClientValidator.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Validators\\ClientValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:57:30.251Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ReportDto.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\ReportDto.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\DTOs\\ReportDto.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\ReportDto.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\DTOs\\ReportDto.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:56:47.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "PaymentDto.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\PaymentDto.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\DTOs\\PaymentDto.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\PaymentDto.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\DTOs\\PaymentDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:56:32.144Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "InvoiceDto.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\InvoiceDto.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\DTOs\\InvoiceDto.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\InvoiceDto.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\DTOs\\InvoiceDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:56:16.775Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ProductDto.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\ProductDto.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\DTOs\\ProductDto.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\ProductDto.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\DTOs\\ProductDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:55:59.859Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ClientDto.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\ClientDto.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\DTOs\\ClientDto.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\DTOs\\ClientDto.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\DTOs\\ClientDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T13:55:41.986Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Reminder.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Reminder.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Entities\\Reminder.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Reminder.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Entities\\Reminder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:27:55.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Entities\\Payment.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Payment.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Entities\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:27:37.884Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "InvoiceItem.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\InvoiceItem.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Entities\\InvoiceItem.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\InvoiceItem.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Entities\\InvoiceItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:27:17.218Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Invoice.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Invoice.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Entities\\Invoice.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Invoice.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Entities\\Invoice.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:26:59.279Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "InvoiceBilling.Core\\Entities\\Product.cs",
+              "ToolTip": "D:\\Synture\\InvoiceBillingSystem\\backend\\InvoiceBilling\\InvoiceBilling.Core\\Entities\\Product.cs",
+              "RelativeToolTip": "InvoiceBilling.Core\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T19:26:40.587Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

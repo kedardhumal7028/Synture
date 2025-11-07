@@ -1,0 +1,12 @@
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\bin\Debug\net8.0\InvoiceBilling.Core.deps.json
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\bin\Debug\net8.0\InvoiceBilling.Core.dll
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\bin\Debug\net8.0\InvoiceBilling.Core.pdb
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\InvoiceBilling.Core.csproj.AssemblyReference.cache
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\InvoiceBilling.Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\InvoiceBilling.Core.AssemblyInfoInputs.cache
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\InvoiceBilling.Core.AssemblyInfo.cs
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\InvoiceBilling.Core.csproj.CoreCompileInputs.cache
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\InvoiceBilling.Core.dll
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\refint\InvoiceBilling.Core.dll
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\InvoiceBilling.Core.pdb
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Core\obj\Debug\net8.0\ref\InvoiceBilling.Core.dll

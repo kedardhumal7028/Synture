@@ -1,0 +1,17 @@
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\bin\Debug\net8.0\InvoiceBilling.Infrastructure.deps.json
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\bin\Debug\net8.0\InvoiceBilling.Infrastructure.runtimeconfig.json
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\bin\Debug\net8.0\InvoiceBilling.Infrastructure.dll
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\bin\Debug\net8.0\InvoiceBilling.Infrastructure.pdb
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\bin\Debug\net8.0\InvoiceBilling.Core.dll
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\bin\Debug\net8.0\InvoiceBilling.Core.pdb
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.csproj.AssemblyReference.cache
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.AssemblyInfoInputs.cache
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.AssemblyInfo.cs
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.csproj.CoreCompileInputs.cache
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceB.648DDE24.Up2Date
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.dll
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\refint\InvoiceBilling.Infrastructure.dll
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.pdb
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\InvoiceBilling.Infrastructure.genruntimeconfig.cache
+D:\Synture\InvoiceBillingSystem\backend\InvoiceBilling\InvoiceBilling.Infrastructure\obj\Debug\net8.0\ref\InvoiceBilling.Infrastructure.dll
